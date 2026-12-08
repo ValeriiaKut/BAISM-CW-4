@@ -1,0 +1,22 @@
+R_DEF: Internal format may change without notice
+local
+color ic_launcher_background
+drawable hacked
+drawable ic_launcher_foreground
+id btn
+id image
+id text
+id url
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string base_url
+string do_login
+string email
+string encrypt
+string login
+string password
+string result
+string save
+string tls_check

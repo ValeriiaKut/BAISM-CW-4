@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#3DDC84</color>
+    <string name="app_name">MobileSec Lab</string>
+    <string name="base_url">Base URL</string>
+    <string name="do_login">Log in</string>
+    <string name="email">Email</string>
+    <string name="encrypt">Encrypt Note</string>
+    <string name="login">Login</string>
+    <string name="password">Password</string>
+    <string name="result">Result</string>
+    <string name="save">Save</string>
+    <string name="tls_check">TLS Check</string>
+</resources>
